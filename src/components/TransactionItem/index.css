@@ -1,0 +1,33 @@
+.table-row {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #d7dfe9;
+  padding: 10px 0;
+}
+
+.transaction-text {
+  width: 30%;
+  font-size: 14px;
+  color: #475569;
+  margin: 0;
+}
+
+.delete-container {
+  width: 10%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.delete-button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  outline: none;
+}
+
+.delete-img {
+  width: 18px;
+  height: 18px;
+}
+

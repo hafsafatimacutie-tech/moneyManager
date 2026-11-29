@@ -1,0 +1,52 @@
+.money-details-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.balance-container,
+.income-container,
+.expenses-container {
+  display: flex;
+  align-items: center;
+  flex-grow: 1;
+  min-width: 260px;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 0 12px 12px 0;
+}
+
+.balance-container {
+  background-color: #ecfccb;
+  border: 1px solid #84cc16;
+}
+
+.income-container {
+  background-color: #cffafe;
+  border: 1px solid #06b6d4;
+}
+
+.expenses-container {
+  background-color: #ede9fe;
+  border: 1px solid #7c3aed;
+}
+
+.details-img {
+  width: 60px;
+  height: 60px;
+  margin-right: 16px;
+}
+
+.details-text {
+  font-size: 16px;
+  color: #475569;
+  margin: 0 0 6px;
+}
+
+.details-money {
+  font-size: 28px;
+  font-weight: 500;
+  color: #334155;
+  margin: 0;
+}
+
